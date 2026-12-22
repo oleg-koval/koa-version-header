@@ -55,13 +55,13 @@
     "intercept": "NODE_PATH=.. node demo/intercept.js"
   },
   "devDependencies": {
-    "axios": "0.9.1",
+    "axios": "0.34.0",
     "git-issues": "1.2.0",
-    "koa": "1.2.0",
+    "koa": "3.3.1",
     "mocha": "2.4.5",
     "nsp": "2.2.1",
     "pre-git": "3.7.1",
-    "semantic-release": "^4.3.5",
+    "semantic-release": "^26.0.3",
     "semver": "5.1.0",
     "standard": "6.0.8",
     "standard-format": "2.1.1"
